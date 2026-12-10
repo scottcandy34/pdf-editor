@@ -488,9 +488,6 @@ export function Desk() {
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>PDF Editor</p>
           <p className="flex flex-wrap gap-x-4 gap-y-2">
-            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com">
-              Home
-            </a>
             <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/about">
               About
             </a>
