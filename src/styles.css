@@ -52,7 +52,13 @@
   }
 }
 
-/* The Mauris Nulla menu is a fixed bar. Keep the app header below it. */
+/* The Mauris Nulla menu is a fixed bar. Keep the app header below it,
+   and fit the empty desk in the space under the bar so the footer
+   sits on the bottom of the screen instead of causing a scroll. */
 body:has(#mn-bar-spacer) header {
   top: 61px;
+}
+
+body:has(#mn-bar-spacer) .desk {
+  min-height: calc(100dvh - 61px);
 }

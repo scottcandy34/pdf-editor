@@ -302,7 +302,7 @@ export function Desk() {
   const draggedIndex = dragged ? sheets.findIndex((sheet) => sheet.id === dragged.id) : -1;
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="desk flex min-h-dvh flex-col">
       <header className="sticky top-0 z-20 border-b border-line bg-paper/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4">
           <div className="flex items-center gap-3">
@@ -401,7 +401,7 @@ export function Desk() {
         onChange={onPick}
       />
 
-      <main className="mx-auto max-w-6xl px-4 py-6">
+      <main className="mx-auto max-w-6xl px-4 py-4 sm:py-6">
         {(status || error) && (
           <div className="mb-4 space-y-2">
             {status && (
@@ -485,7 +485,7 @@ export function Desk() {
       </main>
 
       <footer className="relative z-0 mt-auto border-t border-line">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-5 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:py-8">
           <p>PDF Editor</p>
           <p className="flex flex-wrap gap-x-4 gap-y-2">
             <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/about">
@@ -589,11 +589,11 @@ function IconButton({
 
 function EmptyDesk({ busy, onBrowse }: { busy: boolean; onBrowse: () => void }) {
   return (
-    <section className="mx-auto max-w-xl rounded-2xl border border-dashed border-line bg-sheet px-6 py-14 text-center">
+    <section className="mx-auto max-w-xl rounded-2xl border border-dashed border-line bg-sheet px-6 py-8 text-center sm:py-14">
       <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-ink text-paper">
         <Files className="size-6" aria-hidden="true" />
       </span>
-      <h2 className="mt-5 font-display text-4xl leading-tight tracking-tight">Gather the pages.</h2>
+      <h2 className="mt-4 font-display text-3xl leading-tight tracking-tight sm:mt-5 sm:text-4xl">Gather the pages.</h2>
       <p className="mx-auto mt-3 max-w-md text-base leading-relaxed text-muted">
         Drop in PDFs and pictures. Drag pages into order, rotate or remove any of them, then download a
         single PDF. Files stay in this browser.
@@ -602,12 +602,12 @@ function EmptyDesk({ busy, onBrowse }: { busy: boolean; onBrowse: () => void }) 
         type="button"
         onClick={onBrowse}
         disabled={busy}
-        className="mt-6 inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-copper px-5 text-sm font-medium text-copper-ink hover:bg-copper-deep disabled:opacity-40"
+        className="mt-4 inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-copper px-5 text-sm font-medium text-copper-ink hover:bg-copper-deep disabled:opacity-40 sm:mt-6"
       >
         <Plus className="size-4" aria-hidden="true" />
         {busy ? "Reading…" : "Choose files"}
       </button>
-      <ul className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-medium tracking-wide text-muted uppercase">
+      <ul className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs font-medium tracking-wide text-muted uppercase sm:mt-6">
         {["PDF", "PNG", "JPG", "WEBP"].map((type) => (
           <li key={type} className="rounded-full border border-line px-2.5 py-1">
             {type}
