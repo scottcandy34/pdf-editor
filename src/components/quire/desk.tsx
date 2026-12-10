@@ -484,35 +484,48 @@ export function Desk() {
         )}
       </main>
 
-      <footer className="mx-auto mt-auto flex w-full max-w-6xl flex-col gap-1 border-t border-line px-4 pt-4 pb-6 text-sm text-muted">
-        <p>
-          PDF Editor by{" "}
-          <a
-            href="https://x.com/scottcandy34"
-            className="font-semibold text-ink underline decoration-line underline-offset-2"
-          >
-            @scottcandy34
-          </a>
-        </p>
-        <p>
-          <a
-            href="https://github.com/scottcandy34/pdf-sheaf"
-            className="inline-flex items-center gap-1.5 font-semibold text-ink underline decoration-line underline-offset-2"
-          >
-            Source code
-            <GitHubMark />
-          </a>
-        </p>
-        <p>
-          Also part of{" "}
-          <a
-            href="https://maurisnulla.com"
-            className="font-semibold text-ink underline decoration-line underline-offset-2"
-          >
-            maurisnulla.com
-          </a>
-        </p>
-        <p>Pages stay in this browser. Nothing is uploaded.</p>
+      <footer className="relative z-0 mt-auto border-t border-line">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>PDF Editor</p>
+          <p className="flex flex-wrap gap-x-4 gap-y-2">
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com">
+              Mauris Nulla
+            </a>
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/about">
+              About
+            </a>
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/privacy">
+              Privacy
+            </a>
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/terms">
+              Terms
+            </a>
+            <a
+              className="underline-offset-4 hover:text-ink hover:underline"
+              href="https://github.com/scottcandy34/pdf-sheaf"
+            >
+              Source code
+            </a>
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://github.com/scottcandy34">
+              GitHub
+            </a>
+            <a className="underline-offset-4 hover:text-ink hover:underline" href="https://x.com/scottcandy34">
+              X
+            </a>
+            <a
+              className="underline-offset-4 hover:text-ink hover:underline"
+              href="https://www.reddit.com/user/scottcandy34"
+            >
+              Reddit
+            </a>
+            <a
+              className="underline-offset-4 hover:text-ink hover:underline"
+              href="https://www.youtube.com/@scottcandy34Online"
+            >
+              YouTube
+            </a>
+          </p>
+        </div>
       </footer>
 
       {fileDrag && (
@@ -551,14 +564,6 @@ export function Desk() {
         </div>
       )}
     </div>
-  );
-}
-
-function GitHubMark() {
-  return (
-    <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 fill-current">
-      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-    </svg>
   );
 }
 
