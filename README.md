@@ -2,7 +2,7 @@
 
 Combine PDFs and pictures into one file. Put the pages in the order you want, drop the ones you do not, and download a new PDF. The files never leave the browser.
 
-![PDF Editor before any files are added. A dashed card reads Gather the pages, with a red Choose files button.](docs/empty.jpg)
+![PDF Editor before any files are added. A dashed card reads Gather the pages, with a red Choose files button.](docs/readme-empty.jpg)
 
 PDF Editor is a page desk. You open it when you have a stack of documents that should have been one document, plus a photo or a scan that belongs in the middle. Drop the files on the page. Every page of every PDF becomes its own card. Every picture becomes a card too. The order of the cards is the order of the file you download.
 
@@ -12,7 +12,7 @@ PDF Editor is part of [maurisnulla.com](https://maurisnulla.com).
 
 ## The desk
 
-![Five pages open in PDF Editor. Four are from PDFs named alpha and beta. The last card is a picture. Page two is rotated 90 degrees.](docs/pages.jpg)
+![Five pages open in PDF Editor. Four are from PDFs named alpha and beta. The last card is a picture. Page two is rotated 90 degrees.](docs/readme-pages.jpg)
 
 A PDF is split into its pages. A picture is a single page. Files you add later land at the end, so a new document does not scramble an order you already set.
 
@@ -22,7 +22,7 @@ Undo walks back through adds, moves, rotations, and deletions, forty steps deep.
 
 Download builds one PDF from the cards still on the desk, in the order shown, and saves it.
 
-![PDF Editor on a phone, with the same empty desk stacked into a narrow column.](docs/phone.jpg)
+![PDF Editor on a phone, with the same empty desk stacked into a narrow column.](docs/readme-phone.jpg)
 
 On a phone the cards sit in two columns. Dragging works with a finger. Rotate and remove stay on the card, so a drag does not start when you meant to tap a button.
 
