@@ -310,7 +310,7 @@ export function Desk() {
               <Files className="size-5" aria-hidden="true" />
             </span>
             <div className="min-w-0">
-              <h1 className="font-display text-2xl leading-none tracking-tight">PDF Desk</h1>
+              <h1 className="font-display text-2xl leading-none tracking-tight">PDF Editor</h1>
               <p className="text-sm text-muted">Combine pages, then download one PDF</p>
             </div>
             <p className="ml-auto hidden text-sm text-muted sm:block">{countLabel}</p>
@@ -486,7 +486,7 @@ export function Desk() {
 
       <footer className="mx-auto mt-auto flex w-full max-w-6xl flex-col gap-1 border-t border-line px-4 pt-4 pb-6 text-sm text-muted">
         <p>
-          PDF Desk by{" "}
+          PDF Editor by{" "}
           <a
             href="https://x.com/scottcandy34"
             className="font-semibold text-ink underline decoration-line underline-offset-2"
