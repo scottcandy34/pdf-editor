@@ -257,8 +257,8 @@ export async function buildPdf(sheets: Sheet[], title: string): Promise<Uint8Arr
   if (sheets.length === 0) throw new Error("Add at least one page first");
   const out = await PDFDocument.create();
   out.setTitle(title);
-  out.setCreator("Sheaf");
-  out.setProducer("Sheaf");
+  out.setCreator("PDF Desk");
+  out.setProducer("PDF Desk");
 
   const loaded = new Map<string, PDFDocument>();
 
