@@ -51,3 +51,8 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* The Mauris Nulla menu is a fixed bar. Keep the app header below it. */
+body:has(#mn-bar-spacer) header {
+  top: 61px;
+}
