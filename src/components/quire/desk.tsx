@@ -489,7 +489,7 @@ export function Desk() {
           <p>PDF Editor</p>
           <p className="flex flex-wrap gap-x-4 gap-y-2">
             <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com">
-              Mauris Nulla
+              Home
             </a>
             <a className="underline-offset-4 hover:text-ink hover:underline" href="https://maurisnulla.com/about">
               About
